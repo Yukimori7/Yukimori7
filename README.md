@@ -23,9 +23,9 @@ No activity tracked
 
 ### 👻 Year and Life
 <!-- progress starts -->
-⏳ Year progress ▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓░ 99.8%   
+⏳ Year progress ░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░ 0.1%   
 😱 Life progress ▓▓▓▓▓▓▓▓▓▓▓░░░░░░░░░░░░░░░░░░░ 39.7%   
-⏰ Update on 2026-12-31 07:42:08
+⏰ Update on 2027-01-01 07:52:03
 
 <!-- progress ends -->
 
